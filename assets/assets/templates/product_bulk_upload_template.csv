@@ -1,0 +1,6 @@
+productName,costPrice,sellingPrice,mrp,productType,description,hsnCode,barcode,unitOfMeasure,category,subcategory,stockQuantity,taxRate,manufactureDate,expiryDate
+"iPhone 14","45000.00","55000.00","60000.00","physical","Latest iPhone model with advanced features","85171200","123456789012","PCS","Electronics","Mobile","25","18.0","2024-01-15","2025-12-31"
+"Samsung Galaxy S23","40000.00","50000.00","55000.00","physical","Premium Android smartphone","85171200","234567890123","PCS","Electronics","Mobile","30","18.0","2024-02-01","2025-11-30"
+"Laptop Dell Inspiron","35000.00","45000.00","50000.00","physical","High performance laptop for professionals","84713000","345678901234","PCS","Electronics","Computer","15","18.0","2024-01-10","2026-01-10"
+"Wireless Headphones","2500.00","3500.00","4000.00","physical","Bluetooth noise-cancelling headphones","85183000","456789012345","PCS","Electronics","Audio","50","18.0","2024-03-01","2025-03-01"
+"Office Chair","8000.00","12000.00","15000.00","physical","Ergonomic office chair with lumbar support","94013000","567890123456","PCS","Furniture","Office","20","18.0","2024-01-20","2026-01-20"
